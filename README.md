@@ -1,21 +1,12 @@
 # Blur Challenge Frontend - React Uygulaması
 
-## Ne Yaptım
-
 Bu proje, Blur Teknoloji firmasının Full-Stack pozisyonu için geliştirdiğim modern React frontend uygulamasıdır. Şirket yönetim sistemi için kullanıcı arayüzü sağlıyor.
 
-## Kullandığım Teknolojiler
-
 ### Ana Teknolojiler:
-- React 19.1, Vite 6.3.5, React Router 7.6.2, TailwindCSS 4.1.10, DaisyUI 5.0.43
-
-### Geliştirme Araçları:
-- ESLint, Vite Dev Server, Environment Variables
-
-## Nasıl Çalıştırılır
+- React, Vite, React Router, TailwindCSS, DaisyUI 
 
 ### Gereksinimler:
-- Node.js (v18+), npm (v8+), Git
+- Node.js, npm, Git
 
 ### 1. Repository'yi Clone Et:
 ```bash
@@ -35,11 +26,9 @@ npm run dev
 
 Frontend `http://localhost:5173` portunda çalışacak
 
-### 4. Test Et:
+### 4. Test:
 - Ana sayfa: `http://localhost:5173`
 - Şirketler sayfası: `http://localhost:5173/enterprises`
-
-## Ne Yaptım
 
 ### Ana Özellikler:
 - Şirket listesi, oluşturma, detayları, durum yönetimi, silme
@@ -68,8 +57,6 @@ src/
 - `config/config.js` - Uygulama konfigürasyonu
 - `utils/requesting.jsx` - API communication utilities
 
-## Build ve Deployment
-
 ### Development:
 ```bash
 npm run dev
@@ -81,28 +68,14 @@ npm run build
 npm run preview
 ```
 
-### Deployment Seçenekleri:
-- Vercel, Netlify, Azure Static Web Apps, GitHub Pages
-
-## Karşılaştığım Sorunlar
-
-### Yaygın Sorunlar:
-1. **Frontend Başlamıyor**: Node.js ve npm versiyonlarını kontrol et
-2. **Backend Bağlantı Hatası**: Backend'in çalıştığını doğrula
-3. **Build Hataları**: Dependencies'leri temizle
-
-## API Integration
-
 ### Backend Gereksinimleri:
 - `GET /api/Company` - Şirket listesi
 - `POST /api/Company` - Yeni şirket oluşturma
 - `PUT /api/Company/{id}/toggle-status` - Durum değiştirme
 - `DELETE /api/Company/{id}` - Şirket silme
 
-## Neler Başardım
-
-### Tamamladığım Gereksinimler:
-- Modern React Development (React 19 + Vite)
+### Gereksinimler:
+- Modern React Development (React + Vite)
 - Professional UI/UX (TailwindCSS + DaisyUI)
 - Responsive Design (Mobile-first approach)
 - Form Validation (Client-side validation)
@@ -110,23 +83,11 @@ npm run preview
 - Configuration Management (Environment variables)
 - Code Quality (ESLint + best practices)
 
-### Gösterdiğim Yetkinlikler:
-- Modern Frontend (React 19, Vite, TailwindCSS)
+### Yetkinlikler:
+- Modern Frontend (React, Vite, TailwindCSS)
 - Component Architecture (Reusable, maintainable components)
 - State Management (React hooks ve modern patterns)
 - API Integration (RESTful API communication)
 - Configuration (Environment-based settings)
 - Build & Deployment (Production-ready builds)
 - Code Quality (Professional development standards)
-
-## İletişim
-
-- **Developer**: [Your Name]
-- **Position**: Full-Stack Developer
-- **Company**: Blur Teknoloji
-- **Project Type**: Frontend Case Study
-
----
-
-*Bu proje, Blur Teknoloji firmasının Full-Stack pozisyonu için hazırladığım bir case study'dir. Modern frontend development practices kullanarak geliştirdim.*
-
