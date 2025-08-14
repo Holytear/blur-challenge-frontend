@@ -1,12 +1,7 @@
 # Blur Challenge Frontend - React Uygulaması
 
-Bu proje, Blur Teknoloji firmasının Full-Stack pozisyonu için geliştirdiğim modern React frontend uygulamasıdır. Şirket yönetim sistemi için kullanıcı arayüzü sağlıyor.
-
-### Ana Teknolojiler:
-- React, Vite, React Router, TailwindCSS, DaisyUI 
-
 ### Gereksinimler:
-- Node.js, npm, Git
+- React, Vite, React Router, TailwindCSS, DaisyUI 
 
 ### 1. Repository'yi Clone Et:
 ```bash
